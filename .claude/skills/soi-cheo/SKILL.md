@@ -17,8 +17,9 @@ description: Soi chéo giao dịch với người liên quan giữa báo cáo qu
 6. Lập bảng tên (đầy đủ, viết tắt), quy đổi về đồng, nối từng giao dịch. Sai số làm tròn chấp nhận: 0,01 triệu đồng.
 7. Gắn nhãn: `khop`, `lech`, `thieu` (có ở báo cáo tài chính, không có ở báo cáo quản trị), `can` (cần người xem), `chua` (chưa soi).
 8. Gắn ảnh trang nguồn của **cả hai** tài liệu cho mỗi dòng. Với dòng `thieu`, ảnh phải cho thấy toàn bộ mục VII, đến khi sang mục VIII.
-9. Đọc ngược: mỗi giao dịch trong thuyết minh đã có dòng trong bảng chưa.
-10. Chạy skill `qc-doc-lap`.
+9. Cộng lại từng mục và cả bảng, so với dòng tổng in trong tài liệu. Lệch tổng nghĩa là đọc sai hoặc sót dòng. Dòng gộp nhóm ("công ty con khác") thì cộng các dòng tương ứng bên kia rồi mới so.
+10. Đọc ngược: mỗi giao dịch trong thuyết minh đã có dòng trong bảng chưa.
+11. Chạy skill `qc-doc-lap`.
 
 ## Mẫu khác nhau đã gặp
 
@@ -30,6 +31,7 @@ description: Soi chéo giao dịch với người liên quan giữa báo cáo qu
 ## Lời văn
 
 - Chỉ viết "hai tài liệu khác nhau". Không viết công ty vi phạm.
+- Khoản góp vốn có thể là mua cổ phiếu từ bên thứ ba. Chưa rõ người bán thì gắn `can`, không gắn `thieu`.
 - Quan hệ chưa rõ thì ghi cần chuyên viên xác định, không ghi "phải bổ sung".
 - Không có trang nguồn thì không có dòng.
 - Không kết luận được thì ghi "chưa kết luận" và lý do.
