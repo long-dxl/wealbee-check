@@ -1,0 +1,49 @@
+{
+ "phieu": [
+  [
+   "Đủ mục theo Phụ lục V",
+   "24 trên 24"
+  ],
+  [
+   "Mục không có lỗi của người viết, lần một",
+   "12 trên 24"
+  ],
+  [
+   "Mục không có lỗi của người viết, lần hai",
+   "23 trên 24"
+  ],
+  [
+   "Mục không có lỗi của người viết, lần ba",
+   "24 trên 24"
+  ],
+  [
+   "Số, ngày, tên khớp hồ sơ (đo ở lần hai)",
+   "104 trên 104 phép so"
+  ],
+  [
+   "Tỷ lệ sở hữu cuối kỳ tính lại",
+   "36 trên 36 dòng"
+  ],
+  [
+   "Dàn trang tệp Word",
+   "Bên làm đã xem từng trang"
+  ],
+  [
+   "Đối chiếu nguyên văn Phụ lục V trong công báo",
+   "Chưa"
+  ],
+  [
+   "Chuyên viên pháp chế xem và ký",
+   "Chưa"
+  ]
+ ],
+ "loi": [
+  "Mục II.3, III.3, III.4 có câu tường thuật không có nguồn. Đã thay bằng nội dung trích từ biên bản họp.",
+  "Mục VII.2 không cảnh báo giao dịch diễn ra trước ngày nghị quyết. Đã đánh dấu 4 dòng.",
+  "Mục VII.3 và VII.4.3 ghi “không phát sinh” khi chưa có xác nhận. Đã gắn nguồn hoặc đánh dấu.",
+  "Danh sách công ty lập thiếu Mẫu Phúc nhưng báo cáo không nói. Đã đánh dấu.",
+  "Không nêu quan hệ của ông Khải với công ty mẹ, trong khi ông không biểu quyết vì có liên quan. Đã bổ sung.",
+  "Mục III.5 khẳng định không có hoạt động khác mà không có nguồn. Đã chuyển thành chỗ chờ xác nhận.",
+  "Hồ sơ kiểm tra thiếu nguồn cho tổng tài sản và thiếu kiến nghị ngày 20/10/2026 của Ban Kiểm soát. Đã bổ sung."
+ ]
+}
