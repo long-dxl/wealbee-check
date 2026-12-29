@@ -8,9 +8,10 @@ description: Thu thập và kiểm tra hồ sơ trước khi soi chéo hoặc vi
 ## Trường hợp 1: soi chéo từ tài liệu công khai
 
 1. Lấy báo cáo tình hình quản trị và báo cáo tài chính kiểm toán cùng năm. Nguồn: trang quan hệ cổ đông của công ty, trang của Sở Giao dịch Chứng khoán, kho tài liệu của Vietstock.
-2. Lấy cả báo cáo riêng và báo cáo hợp nhất. Soi bằng báo cáo riêng khi công ty có công ty con.
-3. Mở trang đầu và trang ký, ghi số văn bản và ngày ký.
-4. Nếu công ty đã đính chính, giữ cả hai bản và ghi rõ đang soi bản nào.
+2. Lấy báo cáo thường niên của năm trước và năm soi, để có danh sách cổ đông lớn.
+3. Lấy cả báo cáo riêng và báo cáo hợp nhất. Soi bằng báo cáo riêng khi công ty có công ty con.
+4. Mở trang đầu và trang ký, ghi số văn bản và ngày ký.
+5. Nếu công ty đã đính chính, giữ cả hai bản và ghi rõ đang soi bản nào.
 
 ## Trường hợp 2: viết báo cáo quản trị từ hồ sơ công ty
 
