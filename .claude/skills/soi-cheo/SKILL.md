@@ -13,11 +13,12 @@ description: Soi chéo giao dịch với người liên quan giữa báo cáo qu
    - đầu tư tài chính, phần "Giao dịch với công ty con"
    - vay, phải thu, phải trả với bên liên quan
 4. Đọc trên ảnh trang. Bản chữ do máy nhận dạng chỉ dùng để tìm trang.
-5. Lập bảng tên (đầy đủ, viết tắt), quy đổi về đồng, nối từng giao dịch. Sai số làm tròn chấp nhận: 0,01 triệu đồng.
-6. Gắn nhãn: `khop`, `lech`, `thieu` (có ở báo cáo tài chính, không có ở báo cáo quản trị), `can` (cần người xem), `chua` (chưa soi).
-7. Gắn ảnh trang nguồn của **cả hai** tài liệu cho mỗi dòng. Với dòng `thieu`, ảnh phải cho thấy toàn bộ mục VII, đến khi sang mục VIII.
-8. Đọc ngược: mỗi giao dịch trong thuyết minh đã có dòng trong bảng chưa.
-9. Chạy skill `qc-doc-lap`.
+5. So danh sách người liên quan với danh sách cổ đông lớn trong báo cáo thường niên năm trước và năm soi. Cổ đông giữ trên 10% vốn mà không có tên thì thêm một dòng `thieu`. Ghi ngày tính tỷ lệ. Chụp cả phần tổ chức của phụ lục, từ dòng đầu đến dòng cuối.
+6. Lập bảng tên (đầy đủ, viết tắt), quy đổi về đồng, nối từng giao dịch. Sai số làm tròn chấp nhận: 0,01 triệu đồng.
+7. Gắn nhãn: `khop`, `lech`, `thieu` (có ở báo cáo tài chính, không có ở báo cáo quản trị), `can` (cần người xem), `chua` (chưa soi).
+8. Gắn ảnh trang nguồn của **cả hai** tài liệu cho mỗi dòng. Với dòng `thieu`, ảnh phải cho thấy toàn bộ mục VII, đến khi sang mục VIII.
+9. Đọc ngược: mỗi giao dịch trong thuyết minh đã có dòng trong bảng chưa.
+10. Chạy skill `qc-doc-lap`.
 
 ## Mẫu khác nhau đã gặp
 
